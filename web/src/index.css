@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  font-family: 'Manrope', sans-serif;
+}
+
+::selection {
+  background: #f0c447;
+  color: #1a1a1a;
+}
+
+a {
+  color: #3b1f1f;
+  text-decoration: none;
+}
+
+.font-serif-display {
+  font-family: 'Playfair Display', serif;
+}
+
+@keyframes wordFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-word-fade-in {
+  animation: wordFadeIn 0.5s ease;
+}
+
+.cta-primary:hover {
+  background: #e5b833 !important;
+}
+
+.cta-secondary:hover {
+  background: #3b1f1f !important;
+  color: #fefcf8 !important;
+}

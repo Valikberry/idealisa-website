@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>IdealIsa | Brand Strategy &amp; Corporate Communication Agency in Angola</title>
+  <meta name="description" content="IdealIsa is a leading brand strategy, corporate communication, and project management company in Luanda, Angola. Strategy that positions, communication that strengthens, projects that create impact.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: #FFFFFF; }
+    ::selection { background: #F0C447; color: #1A1A1A; }
+    a { color: #3B1F1F; text-decoration: none; }
+    a:hover { color: #F0C447; }
+    @keyframes wordFadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</helmet>
+
+<div style="background:#FFFFFF; color:#1A1A1A; font-family:'Manrope',sans-serif; width:100%; overflow-x:hidden;">
+
+  <!-- HEADER -->
+  <header data-screen-label="Header" style="position:fixed; top:0; left:0; right:0; z-index:9999; display:flex; align-items:center; justify-content:space-between; padding:18px 5vw; background:#000000;">
+    <div style="display:flex; align-items:center; gap:10px;">
+      <svg width="28" height="28" viewBox="0 0 30 30" fill="none">
+        <circle cx="15" cy="12" r="8" stroke="#F0C447" stroke-width="2.5"></circle>
+        <line x1="12" y1="23" x2="18" y2="23" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></line>
+        <line x1="13" y1="26" x2="17" y2="26" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"></line>
+        <line x1="15" y1="4" x2="15" y2="1" stroke="#F0C447" stroke-width="2" stroke-linecap="round"></line>
+      </svg>
+      <span style="font-family:'Playfair Display',serif; font-weight:700; font-size:21px; color:#FFFFFF;">Ideal<span style="color:#F0C447;">Isa</span></span>
+    </div>
+    <nav style="display:flex; gap:34px;">
+      <a href="Who We Are.dc.html" style="color:#FFFFFF; font-size:14.5px; font-weight:600;">{{ t.navWho }}</a>
+      <a href="What We Do.dc.html" style="color:#FFFFFF; font-size:14.5px; font-weight:600;">{{ t.navWhat }}</a>
+      <a href="#services" style="color:#FFFFFF; font-size:14.5px; font-weight:600;">{{ t.navServices }}</a>
+      <a href="#contact" style="color:#FFFFFF; font-size:14.5px; font-weight:600;">{{ t.navContact }}</a>
+    </nav>
+    <div style="position:relative; display:flex; align-items:center; background:#FFFFFF; border:1px solid rgba(0,0,0,0.15); border-radius:100px; padding:3px; width:84px;">
+      <div style="position:absolute; top:3px; bottom:3px; left:{{ knobLeft }}; width:38px; background:#2E7D32; border-radius:100px; transition:left 0.2s ease;"></div>
+      <button onClick="{{ setEn }}" style="position:relative; z-index:1; border:none; background:transparent; color:{{ enColor }}; font-size:13px; font-weight:700; padding:6px 0; width:38px; border-radius:100px; cursor:pointer;">EN</button>
+      <button onClick="{{ setPt }}" style="position:relative; z-index:1; border:none; background:transparent; color:{{ ptColor }}; font-size:13px; font-weight:700; padding:6px 0; width:38px; border-radius:100px; cursor:pointer;">PT</button>
+    </div>
+  </header>
+  <div style="height:66px;"></div>
+
+  <!-- HERO -->
+  <section data-screen-label="Hero" style="position:relative; padding:100px 6vw 80px; text-align:center; overflow:hidden; background:#FFFFFF;">
+    <div style="position:absolute; inset:0; background-image:url('assets/luanda-skyline.png'); background-size:cover; background-position:center; opacity:0.2; z-index:0;"></div>
+    <div style="position:absolute; inset:0; background:radial-gradient(ellipse 60% 55% at 50% 40%, rgba(255,255,255,0.95) 0%, rgba(255,254,249,0.78) 45%, rgba(255,254,249,0.25) 100%); z-index:1;"></div>
+    <div style="position:relative; z-index:2; display:inline-block;">
+      <div style="position:absolute; left:-6px; top:-30px; display:inline-flex; align-items:center; gap:6px; background:#FFFFFF; border:1px solid rgba(0,0,0,0.15); border-radius:100px; padding:7px 14px; font-size:12px; font-weight:700; color:#000000; letter-spacing:0.4px; transform:rotate(-4deg);">
+        STRATEGY-LED
+      </div>
+      <div style="position:absolute; right:-6px; top:-30px; display:inline-flex; align-items:center; gap:6px; background:#FFFFFF; border:1px solid rgba(0,0,0,0.15); border-radius:100px; padding:7px 14px; font-size:12px; font-weight:700; color:#F0C447; letter-spacing:0.4px; transform:rotate(4deg);">
+        LUANDA · ANGOLA
+      </div>
+      <h1 style="font-family:'Playfair Display',serif; font-weight:700; font-size:clamp(40px,5.8vw,76px); line-height:1.25; margin:40px 0 0; max-width:820px;">
+        <span style="color: #000000; font-size: 65px">{{ heroLine1Static }}{{ heroWord }}</span><br>
+        <span style="color: #F0C447; font-size: 65px">with IdealIsa Intelligence</span>
+      </h1>
+    </div>
+
+    
+
+    <p style="position:relative; z-index:2; max-width:600px; margin:26px auto 0; font-size:17px; line-height:1.65; color:#3A3A3A;">IdealIsa transforms ideas, challenges, and opportunities into practical strategies see our Portfolio to see how we work or contact us to learn more&nbsp;</p><div style="position:relative; z-index:2; display:flex; gap:16px; justify-content:center; margin-top:36px; flex-wrap:wrap;">
+      <a href="#portfolio" style="background:#F0C447; color:#1A1A1A; font-weight:700; font-size:15px; padding:15px 30px; border-radius:8px; display:inline-block; box-shadow:0 8px 24px rgba(240,196,71,0.35);" style-hover="background:#E5B833;">{{ t.ctaPrimary }}</a>
+      <a href="https://wa.me/244936499706" style="border: 1.5px solid #3B1F1F; color: #3B1F1F; font-weight: 700; font-size: 15px; padding: 15px 30px; border-radius: 8px; display: inline-block; background-color: #15E34C" style-hover="background:#3B1F1F; color:#FEFCF8;">{{ t.ctaSecondary }}</a>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section data-screen-label="Trust Strip" style="padding: 56px 6vw 70px; border-top: 1px solid rgba(59,31,31,0.08); border-bottom: 1px solid rgba(59,31,31,0.08); border-color: #00000014; border-width: 2px; border-style: solid">
+    <div style="text-align:center; max-width:700px; margin:0 auto 40px;">
+      <h2 style="font-family: 'Playfair Display',serif; font-weight: 600; font-size: clamp(22px,2.6vw,30px); margin: 0 0 12px; color: #000000">{{ t.trustHeading }}</h2>
+      <p style="color:#8C8175; font-size:13.5px; margin:0; letter-spacing:1.2px; text-transform:uppercase; font-weight:700;">{{ t.trustSub }}</p>
+    </div>
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:50px; max-width:1000px; margin:0 auto;">
+      <sc-for list="{{ visibleClients }}" as="c" hint-placeholder-count="4">
+        <span style="font-family:'Playfair Display',serif; font-size:19px; font-weight:600; color:#B7ABA0; letter-spacing:0.3px;">{{ c }}</span>
+      </sc-for>
+    </div>
+    <div style="text-align:center; margin-top:30px;">
+      <button onClick="{{ toggleShowAll }}" style="background:none; border:none; color:#3B1F1F; font-weight:700; font-size:14px; cursor:pointer; border-bottom:1.5px solid #F0C447; padding-bottom:2px;">{{ seeMoreLabel }}</button>
+    </div>
+  </section>
+
+  <!-- FOUNDER QUOTE -->
+  <section data-screen-label="Founder Quote" style="padding: 90px 6vw; background-color: #F8FDFF">
+    <div style="max-width:1000px; margin:0 auto; display:grid; grid-template-columns:220px 1fr; gap:50px; align-items:center;">
+      <div style="width:220px; height:220px; border-radius:16px; overflow:hidden; border:1px solid rgba(59,31,31,0.15); flex-shrink:0;">
+        <img src="assets/founder-photo.png" alt="Founder & CEO, IdealIsa" style="width:100%; height:100%; object-fit:cover; object-position:top center;" />
+      </div>
+      <div>
+        <p style="font-family: 'Playfair Display',serif; font-style: italic; font-weight: 500; font-size: clamp(20px,2.6vw,28px); line-height: 1.5; color: #000000; margin: 0 0 20px">"{{ t.founderQuote }}"</p>
+        <div style="font-size: 14px; font-weight: 700; color: #FD0303">{{ t.founderAttribution }}</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHO WE ARE -->
+  <section data-screen-label="Who We Are" style="padding:100px 6vw; max-width:880px; margin:0 auto; text-align:center;">
+    <div style="font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #F0C447; text-transform: uppercase; margin-bottom: 16px">{{ t.navWho }}</div>
+    <p style="font-family: 'Playfair Display',serif; font-weight: 500; font-style: normal; font-size: clamp(21px,2.8vw,28px); line-height: 1.6; color: #000000; margin: 0 0 20px">{{ t.whoText }}</p>
+    <a href="Who We Are.dc.html" style="display:inline-block; font-weight:700; font-size:14.5px; color:#3B1F1F; border-bottom:1.5px solid #F0C447; padding-bottom:2px;">{{ t.learnMore }} →</a>
+  </section>
+
+  <!-- WHAT WE DO -->
+  <section id="services" data-screen-label="What We Do" style="padding:20px 6vw 110px;">
+    <div style="text-align:center; margin-bottom:56px;">
+      <div style="font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #F0C447; text-transform: uppercase; margin-bottom: 14px">{{ t.navWhat }}</div>
+      <h2 style="font-family:'Playfair Display',serif; font-weight:700; font-size:clamp(28px,3.6vw,44px); margin:0; color:#3B1F1F;">{{ t.whatHeading }}</h2>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:24px; max-width:1200px; margin:0 auto;">
+      <sc-for list="{{ services }}" as="s" hint-placeholder-count="3">
+        <div style="background:#FFFFFF; border:1px solid rgba(59,31,31,0.12); border-radius:16px; padding:36px 30px; box-shadow:0 4px 20px rgba(59,31,31,0.05);">
+          <div style="width:46px; height:46px; border-radius:10px; background:rgba(240,196,71,0.18); display:flex; align-items:center; justify-content:center; margin-bottom:22px;">
+            <div style="width:16px; height:16px; border-radius:50%; border:2px solid #F0C447;"></div>
+          </div>
+          <h3 style="font-family:'Playfair Display',serif; font-weight:600; font-size:21px; margin:0 0 12px; color:#3B1F1F;">{{ s.title }}</h3>
+          <p style="color:#5A5148; font-size:14.5px; line-height:1.7; margin:0;">{{ s.desc }}</p>
+        </div>
+      </sc-for>
+    </div>
+    <div style="text-align:center; margin-top:36px;">
+      <a href="What We Do.dc.html" style="display:inline-block; font-weight:700; font-size:14.5px; color:#3B1F1F; border-bottom:1.5px solid #F0C447; padding-bottom:2px;">{{ t.learnMore }} →</a>
+    </div>
+  </section>
+
+  <!-- FROM STRATEGY TO IMPLEMENTATION -->
+  <section data-screen-label="Strategy to Implementation" style="padding: 90px 6vw; background-color: #000000">
+    <div style="max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1fr 1.3fr; gap:60px; align-items:center;">
+      <div>
+        <div style="font-size:13px; font-weight:700; letter-spacing:2px; color:#F0C447; text-transform:uppercase; margin-bottom:14px;">{{ t.implHeading }}</div>
+        <h2 style="font-family:'Playfair Display',serif; font-weight:700; font-size:clamp(26px,3.2vw,38px); margin:0 0 16px; color:#FEFCF8; line-height:1.25;">{{ t.implSub }}</h2>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:12px;">
+        <sc-for list="{{ implementation }}" as="item" hint-placeholder-count="10">
+          <div style="display: flex; align-items: center; gap: 10px; border: 1px solid rgba(240,196,71,0.25); border-radius: 10px; padding: 14px 16px; background-color: #FBBA001A; border-color: #FFFFFF40">
+            <div style="width:6px; height:6px; border-radius:50%; background:#F0C447; flex-shrink:0;"></div>
+            <span style="font-size:14px; color:#F3EDE3; font-weight:600;">{{ item }}</span>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION / VISION / VALUES -->
+  <section data-screen-label="Mission Vision Values" style="padding:110px 6vw;">
+    <div style="max-width:1200px; margin:0 auto; display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:28px;">
+      <div style="border-radius:16px; padding:38px; background:#F8F2E4; border:1px solid rgba(59,31,31,0.1);">
+        <div style="font-size:13px; font-weight:700; letter-spacing:2px; color:#F0C447; text-transform:uppercase; margin-bottom:16px;">{{ t.missionLabel }}</div>
+        <p style="font-family: 'Playfair Display',serif; font-size: 19px; line-height: 1.6; color: #000000; margin: 0">{{ t.missionText }}</p>
+      </div>
+      <div style="border-radius:16px; padding:38px; background:#F8F2E4; border:1px solid rgba(59,31,31,0.1);">
+        <div style="font-size:13px; font-weight:700; letter-spacing:2px; color:#F0C447; text-transform:uppercase; margin-bottom:16px;">{{ t.visionLabel }}</div>
+        <p style="font-family: 'Playfair Display',serif; font-size: 19px; line-height: 1.6; color: #000000; margin: 0">{{ t.visionText }}</p>
+      </div>
+      <div style="border-radius:16px; padding:38px; background:#F8F2E4; border:1px solid rgba(59,31,31,0.1);">
+        <div style="font-size:13px; font-weight:700; letter-spacing:2px; color:#F0C447; text-transform:uppercase; margin-bottom:16px;">{{ t.valuesLabel }}</div>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <sc-for list="{{ values }}" as="v" hint-placeholder-count="4">
+            <span style="font-size: 14px; font-weight: 700; color: #000000; background: rgba(240,196,71,0.25); border-radius: 100px; padding: 8px 16px">{{ v }}</span>
+          </sc-for>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section data-screen-label="Why Choose IdealIsa" style="padding:20px 6vw 110px;">
+    <div style="max-width:800px; margin:0 auto; text-align:center;">
+      <div style="font-size:13px; font-weight:700; letter-spacing:2px; color:#F0C447; text-transform:uppercase; margin-bottom:14px;">{{ t.whyLabel }}</div>
+      <h2 style="font-family:'Playfair Display',serif; font-weight:700; font-size:clamp(28px,3.6vw,42px); margin:0 0 22px; color:#3B1F1F;">{{ t.whyHeading }}</h2>
+      <p style="color:#5A5148; font-size:16px; line-height:1.75; margin:0;">{{ t.whyText }}</p>
+    </div>
+  </section>
+
+  <!-- TRAINING -->
+  <section data-screen-label="Training and Development" style="padding: 90px 6vw; background-color: #000000">
+    <div style="max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1.3fr 1fr; gap:60px; align-items:center;">
+      <div>
+        <div style="font-size:13px; font-weight:700; letter-spacing:2px; color:#F0C447; text-transform:uppercase; margin-bottom:14px;">{{ t.trainingHeading }}</div>
+        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+          <sc-for list="{{ training }}" as="tItem" hint-placeholder-count="6">
+            <span style="font-size:13.5px; font-weight:600; color:#3B1F1F; border:1px solid rgba(59,31,31,0.2); border-radius:100px; padding:9px 16px; background:#FFFFFF;">{{ tItem }}</span>
+          </sc-for>
+        </div>
+      </div>
+      <p style="color: #FFFFFF; font-size: 16px; line-height: 1.75; margin: 0; width: 427px; height: 88px">{{ t.trainingText }}</p>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGY -->
+  <section data-screen-label="Technology and Digital Solutions" style="padding:110px 6vw;">
+    <div style="max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1fr 1.3fr; gap:60px; align-items:center;">
+      <div>
+        <div style="font-size:13px; font-weight:700; letter-spacing:2px; color:#F0C447; text-transform:uppercase; margin-bottom:14px;">{{ t.techHeading }}</div>
+        <p style="color: #000000; font-size: 15px; line-height: 1.7; margin: 0">{{ t.techText }}</p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(2,1fr); gap:12px;">
+        <sc-for list="{{ tech }}" as="item" hint-placeholder-count="6">
+          <div style="display:flex; align-items:center; gap:10px; background:rgba(240,196,71,0.1); border:1px solid rgba(240,196,71,0.3); border-radius:10px; padding:14px 16px;">
+            <div style="width:6px; height:6px; border-radius:50%; background:#F0C447; flex-shrink:0;"></div>
+            <span style="font-size:14px; color:#3B1F1F; font-weight:600;">{{ item }}</span>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section data-screen-label="FAQ" style="padding:20px 6vw 110px; max-width:900px; margin:0 auto;">
+    <div style="text-align:center; margin-bottom:46px;">
+      <div style="font-size:13px; font-weight:700; letter-spacing:2px; color:#F0C447; text-transform:uppercase; margin-bottom:14px;">FAQ</div>
+      <h2 style="font-family:'Playfair Display',serif; font-weight:700; font-size:clamp(26px,3.2vw,36px); margin:0; color:#3B1F1F;">{{ t.faqHeading }}</h2>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:14px;">
+      <sc-for list="{{ faqIndexed }}" as="f" hint-placeholder-count="7">
+        <div onClick="{{ f.toggle }}" style="border-radius:14px; padding:26px 28px; background:{{ f.bg }}; cursor:pointer; transition:background 0.2s;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:20px;">
+            <div style="font-family:'Playfair Display',serif; font-weight:600; font-size:18px; color:{{ f.textColor }};">{{ f.q }}</div>
+            <div style="font-size:22px; font-weight:700; color:{{ f.textColor }}; flex-shrink:0;">{{ f.icon }}</div>
+          </div>
+          <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
+            <div style="font-size:14.5px; color:{{ f.answerColor }}; line-height:1.7; margin-top:14px;">{{ f.a }}</div>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" data-screen-label="Footer" style="padding: 70px 6vw 40px; background-color: #000000">
+    <div style="max-width:1200px; margin:0 auto; display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:44px;">
+      <div>
+        <div style="display:flex; align-items:center; gap:10px; margin-bottom:16px;">
+          <svg width="26" height="26" viewBox="0 0 30 30" fill="none">
+            <circle cx="15" cy="12" r="8" stroke="#F0C447" stroke-width="2.5"></circle>
+            <line x1="12" y1="23" x2="18" y2="23" stroke="#FEFCF8" stroke-width="2" stroke-linecap="round"></line>
+            <line x1="13" y1="26" x2="17" y2="26" stroke="#FEFCF8" stroke-width="2" stroke-linecap="round"></line>
+          </svg>
+          <span style="font-family:'Playfair Display',serif; font-weight:700; font-size:19px; color:#FEFCF8;">Ideal<span style="color:#F0C447;">Isa</span></span>
+        </div>
+        <p style="color:#C9BCB0; font-size:14px; line-height:1.7; max-width:280px; margin:0;">{{ t.address }}</p>
+      </div>
+      <div>
+        <div style="font-size:12px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:#F0C447; margin-bottom:16px;">{{ t.footerCompany }}</div>
+        <div style="display:flex; flex-direction:column; gap:8px; font-size:14px; color:#E4DACB;">
+          <a href="Who We Are.dc.html" style="color:#E4DACB;">{{ t.footerAbout }}</a>
+          <a href="What We Do.dc.html" style="color:#E4DACB;">{{ t.navWhat }}</a>
+          <a href="#contact" style="color:#E4DACB;">{{ t.navContact }}</a>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:12px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:#F0C447; margin-bottom:16px;">{{ t.navServices }}</div>
+        <div style="display:flex; flex-direction:column; gap:8px; font-size:14px; color:#E4DACB;">
+          <span>{{ t.svcStrategy }}</span>
+          <span>{{ t.svcComm }}</span>
+          <span>{{ t.svcProject }}</span>
+        </div>
+      </div>
+      <div>
+        <div style="font-size:12px; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; color:#F0C447; margin-bottom:16px;">Blog</div>
+        <p style="color:#C9BCB0; font-size:13.5px; line-height:1.6; margin:0 0 14px;">{{ t.blogText }}</p>
+        <div style="display:flex; flex-direction:column; gap:8px; font-size:14px; color:#E4DACB;">
+          <a href="mailto:geral@idealisa.ao" style="color:#E4DACB;">geral@idealisa.ao</a>
+          <a href="https://instagram.com/idealisa.ao" target="_blank" style="color:#E4DACB;">@idealisa.ao</a>
+        </div>
+      </div>
+    </div>
+    <div style="max-width:1200px; margin:50px auto 0; padding-top:26px; border-top:1px solid rgba(254,252,248,0.12); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;">
+      <span style="font-family:'Playfair Display',serif; font-style:italic; font-size:16px; color:#F0C447;">{{ t.tagline }}</span>
+      <span style="font-size:12.5px; color:#9C8F80;">© 2026 IdealIsa.</span>
+    </div>
+  </footer>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+const STRINGS = {
+  en: {
+    navWho: "Who We Are", navWhat: "What We Do", navServices: "Services", navContact: "Contact Us",
+    badgeLeft: "STRATEGY-LED", badgeRight: "LUANDA · ANGOLA",
+    heroLine1: "Scale Your",
+    heroSub: "IdealIsa transforms ideas, challenges, and opportunities into practical strategies — helping businesses across Angola build stronger brands, sharper communication, and sustainable growth.",
+    ctaPrimary: "See Our Portfolio", ctaSecondary: "Contact on WhatsApp",
+    trustHeading: "Work with Angola's Top Marketing & Communication Company",
+    trustSub: "TRUSTED BY MARKETING TEAMS & COMPANIES IN ANGOLA & BEYOND",
+    seeMore: "See More", seeLess: "See Less",
+    founderPhoto: "founder photo",
+    founderQuote: "We don't just build brands — we build the confidence behind them. Every strategy we create is designed to earn trust, not just attention.",
+    founderAttribution: "Founder & CEO, IdealIsa",
+    whoText: "IdealIsa is a brand strategy, corporate communication, and project management company based in Luanda, Angola. We work as strategic partners  from first diagnosis through full execution helping organisations turn ambition into a brand people trust.",
+    learnMore: "Learn more",
+    whatHeading: "Three disciplines, one strategy",
+    implHeading: "From Strategy to Implementation",
+    implSub: "We build the tools that bring strategy to life",
+    missionLabel: "Mission", missionText: "Transform organizations through strategy, communication, and projects aligned with their purpose.",
+    visionLabel: "Vision", visionText: "Be a leading company in brand strategy, communication, and project management.",
+    valuesLabel: "Values",
+    whyLabel: "Why Choose IdealIsa", whyHeading: "Thinking, vision, communication, execution",
+    whyText: "We combine strategic thinking, business insight, and hands-on execution — delivering tailored communication and marketing solutions for companies across Angola.",
+    trainingHeading: "Training & Development",
+    trainingText: "We equip teams with the skills to deliver consistent, professional experiences  from front-line service to strategic brand thinking.",
+    techHeading: "Technology & Digital Solutions",
+    techText: "From first click to last conversion, we design and maintain the digital presence your brand deserves.",
+    faqHeading: "Common questions",
+    address: "Maculusso, Rua Lourenço Mendes da Conceição, Luanda, Angola",
+    footerCompany: "Company", footerAbout: "About",
+    svcStrategy: "Strategy & Branding", svcComm: "Corporate Communication", svcProject: "Project Management",
+    blogText: "Coming soon — insights on branding, communication, and strategy in Angola.",
+    tagline: "Together we do better!"
+  },
+  pt: {
+    navWho: "Quem Somos", navWhat: "O Que Fazemos", navServices: "Serviços", navContact: "Contacte-nos",
+    badgeLeft: "ORIENTADOS POR ESTRATÉGIA", badgeRight: "LUANDA · ANGOLA",
+    heroLine1: "Potencie a Sua",
+    heroSub: "A IdealIsa transforma ideias, desafios e oportunidades em estratégias práticas — ajudando empresas em todo o Angola a construir marcas mais fortes, uma comunicação mais eficaz e um crescimento sustentável.",
+    ctaPrimary: "Ver o Nosso Portefólio", ctaSecondary: "Contactar via WhatsApp",
+    trustHeading: "Trabalhe com a Melhor Empresa de Marketing e Comunicação de Angola",
+    trustSub: "CONFIADO POR EQUIPAS DE MARKETING E EMPRESAS EM ANGOLA E ALÉM",
+    seeMore: "Ver Mais", seeLess: "Ver Menos",
+    founderPhoto: "foto do fundador",
+    founderQuote: "Não construímos apenas marcas — construímos a confiança por trás delas. Cada estratégia que criamos é pensada para conquistar confiança, não apenas atenção.",
+    founderAttribution: "Fundador(a) e CEO, IdealIsa",
+    whoText: "A IdealIsa é uma empresa de estratégia de marca, comunicação corporativa e gestão de projetos, sediada em Luanda, Angola. Trabalhamos como parceiros estratégicos — desde o diagnóstico inicial até à execução completa — ajudando organizações a transformar ambição numa marca em que as pessoas confiam.",
+    learnMore: "Saiba mais",
+    whatHeading: "Três áreas, uma só estratégia",
+    implHeading: "Da Estratégia à Implementação",
+    implSub: "Construímos as ferramentas que dão vida à estratégia",
+    missionLabel: "Missão", missionText: "Transformar organizações através de estratégia, comunicação e projetos alinhados com o seu propósito.",
+    visionLabel: "Visão", visionText: "Ser uma empresa de referência em estratégia de marca, comunicação e gestão de projetos.",
+    valuesLabel: "Valores",
+    whyLabel: "Porquê Escolher a IdealIsa", whyHeading: "Pensamento, visão, comunicação, execução",
+    whyText: "Combinamos pensamento estratégico, visão de negócio e execução prática — oferecendo soluções de comunicação e marketing à medida para empresas em todo Angola.",
+    trainingHeading: "Formação e Desenvolvimento",
+    trainingText: "Preparamos equipas com as competências para oferecer experiências consistentes e profissionais — do atendimento ao pensamento estratégico de marca.",
+    techHeading: "Tecnologia e Soluções Digitais",
+    techText: "Do primeiro clique à conversão final, criamos e mantemos a presença digital que a sua marca merece.",
+    faqHeading: "Perguntas frequentes",
+    address: "Maculusso, Rua Lourenço Mendes da Conceição, Luanda, Angola",
+    footerCompany: "Empresa", footerAbout: "Sobre",
+    svcStrategy: "Estratégia e Branding", svcComm: "Comunicação Corporativa", svcProject: "Gestão de Projetos",
+    blogText: "Em breve — reflexões sobre marca, comunicação e estratégia em Angola.",
+    tagline: "Juntos fazemos melhor!"
+  }
+};
+
+const SERVICES = {
+  en: [
+    { title: "Strategy & Branding", desc: "Brand strategy, positioning, and rebranding that give your business a clear identity in the Angolan market." },
+    { title: "Corporate Communication", desc: "Reputation management, internal communication, and content strategy that keep your brand consistent and credible." },
+    { title: "Project Management", desc: "From corporate events to brand activations, we plan and execute projects that create real impact." }
+  ],
+  pt: [
+    { title: "Estratégia e Branding", desc: "Estratégia de marca, posicionamento e rebranding que dão à sua empresa uma identidade clara no mercado angolano." },
+    { title: "Comunicação Corporativa", desc: "Gestão de reputação, comunicação interna e estratégia de conteúdo que mantêm a sua marca consistente e credível." },
+    { title: "Gestão de Projetos", desc: "De eventos corporativos a ativações de marca, planeamos e executamos projetos que criam impacto real." }
+  ]
+};
+
+const IMPLEMENTATION = {
+  en: ["Audiovisual Production","Photography","Graphic Design","Content Creation","Campaigns","Event Coverage","Digital Communication","Websites","Promotional Materials","Supplier Coordination"],
+  pt: ["Produção Audiovisual","Fotografia","Design Gráfico","Criação de Conteúdo","Campanhas","Cobertura de Eventos","Comunicação Digital","Websites","Materiais Promocionais","Coordenação de Fornecedores"]
+};
+
+const VALUES = {
+  en: ["Consistency","Impact","Productivity","Innovation"],
+  pt: ["Consistência","Impacto","Produtividade","Inovação"]
+};
+
+const TRAINING = {
+  en: ["Customer Service","Sales","Marketing","Branding","Professional Communication","Team Development"],
+  pt: ["Atendimento ao Cliente","Vendas","Marketing","Branding","Comunicação Profissional","Desenvolvimento de Equipas"]
+};
+
+const TECH = {
+  en: ["Websites","Landing Pages","Digital Strategy","SEO","Digital Advertising","Marketing Automation"],
+  pt: ["Websites","Landing Pages","Estratégia Digital","SEO","Publicidade Digital","Automação de Marketing"]
+};
+
+const HERO_WORDS = {
+  en: ["Marketing","Communication","Strategy"],
+  pt: ["Marketing","Comunicação","Estratégia"]
+};
+
+const CLIENTS_INITIAL = ["Rio Branco Diamantes","Coroa Azul Piscinas","O Leme Educare","Fundação AHAVE"];
+const CLIENTS_MORE = ["The Wine Court","FCKS","New Transitários","Luxury Pool","Malamu","Bico do Sapato","Diesel Barbershop","Angola Sessions","Café Baía","Ruben Produções","Wiza"];
+
+const FAQS = {
+  en: [
+    { q: "What does a brand strategy company actually do?", a: "We diagnose how your business is perceived, define a clear positioning, and build the tools — visual identity, messaging, and communication plans — that bring that positioning to life consistently." },
+    { q: "How is corporate communication different from marketing?", a: "Marketing drives demand and sales; corporate communication builds trust, reputation, and consistency across every stakeholder — employees, media, partners, and the public." },
+    { q: "Do you only work with large companies, or also small businesses in Angola?", a: "We work with organizations of all sizes, from growing local businesses to established institutions, tailoring scope and investment to fit." },
+    { q: "What's included in your project management services?", a: "Planning, budgeting, supplier coordination, and on-the-ground execution supervision for events, campaigns, activations, and launches." },
+    { q: "How long does a rebrand or brand strategy project take?", a: "Most engagements run 6 to 12 weeks depending on scope, from initial diagnosis through final delivery of brand assets and guidelines." },
+    { q: "Do you offer training for our internal team?", a: "Yes — we run practical sessions on customer service, sales, marketing, branding, and professional communication." },
+    { q: "Can IdealIsa manage our social media and digital presence too?", a: "Yes. We build and maintain websites, landing pages, and digital campaigns, and can run ongoing digital strategy and content for your channels." }
+  ],
+  pt: [
+    { q: "O que faz, na prática, uma empresa de estratégia de marca?", a: "Diagnosticamos como a sua empresa é percebida, definimos um posicionamento claro e construímos as ferramentas — identidade visual, mensagens e planos de comunicação — que dão vida a esse posicionamento de forma consistente." },
+    { q: "Qual a diferença entre comunicação corporativa e marketing?", a: "O marketing gera procura e vendas; a comunicação corporativa constrói confiança, reputação e consistência junto de todos os públicos — colaboradores, media, parceiros e o público em geral." },
+    { q: "Trabalham apenas com grandes empresas ou também com pequenos negócios em Angola?", a: "Trabalhamos com organizações de todas as dimensões, desde negócios locais em crescimento até instituições consolidadas, adaptando o âmbito e o investimento." },
+    { q: "O que inclui o serviço de gestão de projetos?", a: "Planeamento, orçamentação, coordenação de fornecedores e supervisão da execução no terreno de eventos, campanhas, ativações e lançamentos." },
+    { q: "Quanto tempo demora um rebranding ou um projeto de estratégia de marca?", a: "A maioria dos projetos demora entre 6 a 12 semanas, consoante o âmbito, desde o diagnóstico inicial até à entrega final dos ativos de marca e das diretrizes." },
+    { q: "Oferecem formação para a nossa equipa interna?", a: "Sim — realizamos sessões práticas sobre atendimento ao cliente, vendas, marketing, branding e comunicação profissional." },
+    { q: "A IdealIsa também pode gerir as nossas redes sociais e presença digital?", a: "Sim. Criamos e mantemos websites, landing pages e campanhas digitais, e podemos gerir a estratégia digital e o conteúdo dos vossos canais de forma contínua." }
+  ]
+};
+
+class Component extends DCLogic {
+  state = { lang: "en", wordIndex: 0, showAllClients: false, openFaq: null };
+
+  componentDidMount() {
+    this._interval = setInterval(() => {
+      this.setState(s => ({ wordIndex: (s.wordIndex + 1) % HERO_WORDS.en.length }));
+    }, 2600);
+  }
+
+  componentWillUnmount() {
+    clearInterval(this._interval);
+  }
+
+  renderVals() {
+    const lang = this.state.lang;
+    const t = STRINGS[lang];
+    const words = HERO_WORDS[lang];
+    const word = words[this.state.wordIndex];
+
+    const heroWord = React.createElement(
+      'span',
+      { key: lang + this.state.wordIndex, style: { color: '#000000', display: 'inline-block', animation: 'wordFadeIn 0.5s ease' } },
+      word
+    );
+    const heroLine1Static = lang === 'pt' ? 'Potencie a Sua ' : 'Scale Your ';
+
+    const faqIndexed = FAQS[lang].map((f, i) => {
+      const open = this.state.openFaq === i;
+      return {
+        q: f.q,
+        a: f.a,
+        open,
+        icon: open ? '−' : '+',
+        bg: open ? '#F0C447' : '#F8F2E4',
+        textColor: '#3B1F1F',
+        answerColor: '#4A3428',
+        toggle: () => this.setState(s => ({ openFaq: s.openFaq === i ? null : i }))
+      };
+    });
+
+    return {
+      t,
+      heroWord,
+      heroLine1Static,
+      knobLeft: lang === 'en' ? '3px' : '43px',
+      enColor: lang === 'en' ? '#FFFFFF' : '#1A1A1A',
+      ptColor: lang === 'pt' ? '#FFFFFF' : '#1A1A1A',
+      setEn: () => this.setState({ lang: 'en' }),
+      setPt: () => this.setState({ lang: 'pt' }),
+      services: SERVICES[lang],
+      implementation: IMPLEMENTATION[lang],
+      values: VALUES[lang],
+      training: TRAINING[lang],
+      tech: TECH[lang],
+      visibleClients: this.state.showAllClients ? [...CLIENTS_INITIAL, ...CLIENTS_MORE] : CLIENTS_INITIAL,
+      seeMoreLabel: this.state.showAllClients ? t.seeLess : t.seeMore,
+      toggleShowAll: () => this.setState(s => ({ showAllClients: !s.showAllClients })),
+      faqIndexed
+    };
+  }
+}
+</script>
+</body>
+</html>
