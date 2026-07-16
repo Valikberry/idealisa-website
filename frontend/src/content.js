@@ -5,7 +5,8 @@ export const STRINGS = {
     navWho: "Who We Are", navWhat: "What We Do", navServices: "Services", navContact: "Contact Us",
     badgeLeft: "STRATEGY-LED", badgeRight: "LUANDA · ANGOLA",
     heroLine1: "Scale Your",
-    heroSub: "IdealIsa transforms ideas, challenges, and opportunities into practical strategies — helping businesses across Angola build stronger brands, sharper communication, and sustainable growth.",
+    heroLine2: "with IdealIsa Intelligence",
+    heroSub: "IdealIsa transforms ideas, challenges, and opportunities into practical strategies. See our portfolio to see how we work, or contact us to learn more.",
     ctaPrimary: "See Our Portfolio", ctaSecondary: "Contact on WhatsApp",
     trustHeading: "Work with Angola's Top Marketing & Communication Company",
     trustSub: "TRUSTED BY MARKETING TEAMS & COMPANIES IN ANGOLA & BEYOND",
@@ -15,7 +16,7 @@ export const STRINGS = {
     founderAttribution: "Founder & CEO, IdealIsa",
     whoText: "IdealIsa is a brand strategy, corporate communication, and project management company based in Luanda, Angola. We work as strategic partners  from first diagnosis through full execution helping organisations turn ambition into a brand people trust.",
     learnMore: "Learn more",
-    whatHeading: "Three disciplines, one strategy",
+    whatHeading: "Four disciplines, one strategy",
     implHeading: "From Strategy to Implementation",
     implSub: "We build the tools that bring strategy to life",
     missionLabel: "Mission", missionText: "Transform organizations through strategy, communication, and projects aligned with their purpose.",
@@ -38,7 +39,8 @@ export const STRINGS = {
     navWho: "Quem Somos", navWhat: "O Que Fazemos", navServices: "Serviços", navContact: "Contacte-nos",
     badgeLeft: "ORIENTADOS POR ESTRATÉGIA", badgeRight: "LUANDA · ANGOLA",
     heroLine1: "Potencie a Sua",
-    heroSub: "A IdealIsa transforma ideias, desafios e oportunidades em estratégias práticas — ajudando empresas em todo o Angola a construir marcas mais fortes, uma comunicação mais eficaz e um crescimento sustentável.",
+    heroLine2: "com a Inteligência IdealIsa",
+    heroSub: "A IdealIsa transforma ideias, desafios e oportunidades em estratégias práticas. Veja o nosso portefólio para perceber como trabalhamos, ou contacte-nos para saber mais.",
     ctaPrimary: "Ver o Nosso Portefólio", ctaSecondary: "Contactar via WhatsApp",
     trustHeading: "Trabalhe com a Melhor Empresa de Marketing e Comunicação de Angola",
     trustSub: "CONFIADO POR EQUIPAS DE MARKETING E EMPRESAS EM ANGOLA E ALÉM",
@@ -48,7 +50,7 @@ export const STRINGS = {
     founderAttribution: "Fundador(a) e CEO, IdealIsa",
     whoText: "A IdealIsa é uma empresa de estratégia de marca, comunicação corporativa e gestão de projetos, sediada em Luanda, Angola. Trabalhamos como parceiros estratégicos — desde o diagnóstico inicial até à execução completa — ajudando organizações a transformar ambição numa marca em que as pessoas confiam.",
     learnMore: "Saiba mais",
-    whatHeading: "Três áreas, uma só estratégia",
+    whatHeading: "Quatro áreas, uma só estratégia",
     implHeading: "Da Estratégia à Implementação",
     implSub: "Construímos as ferramentas que dão vida à estratégia",
     missionLabel: "Missão", missionText: "Transformar organizações através de estratégia, comunicação e projetos alinhados com o seu propósito.",
@@ -71,14 +73,16 @@ export const STRINGS = {
 
 export const SERVICES = {
   en: [
-    { title: "Strategy & Branding", desc: "Brand strategy, positioning, and rebranding that give your business a clear identity in the Angolan market." },
-    { title: "Corporate Communication", desc: "Reputation management, internal communication, and content strategy that keep your brand consistent and credible." },
-    { title: "Project Management", desc: "From corporate events to brand activations, we plan and execute projects that create real impact." }
+    { title: "Strategy & Branding", desc: "Brand strategy, positioning, and rebranding that give your business a clear identity in the Angolan market.", icon: "🎯" },
+    { title: "Corporate Communication", desc: "Reputation management, internal communication, and content strategy that keep your brand consistent and credible.", icon: "💬" },
+    { title: "Project Management", desc: "From corporate events to brand activations, we plan and execute projects that create real impact.", icon: "📋" },
+    { title: "Marketing & Digital Communication", desc: "Campaigns, content, and digital presence that grow reach and engagement across every channel.", icon: "📈" }
   ],
   pt: [
-    { title: "Estratégia e Branding", desc: "Estratégia de marca, posicionamento e rebranding que dão à sua empresa uma identidade clara no mercado angolano." },
-    { title: "Comunicação Corporativa", desc: "Gestão de reputação, comunicação interna e estratégia de conteúdo que mantêm a sua marca consistente e credível." },
-    { title: "Gestão de Projetos", desc: "De eventos corporativos a ativações de marca, planeamos e executamos projetos que criam impacto real." }
+    { title: "Estratégia e Branding", desc: "Estratégia de marca, posicionamento e rebranding que dão à sua empresa uma identidade clara no mercado angolano.", icon: "🎯" },
+    { title: "Comunicação Corporativa", desc: "Gestão de reputação, comunicação interna e estratégia de conteúdo que mantêm a sua marca consistente e credível.", icon: "💬" },
+    { title: "Gestão de Projetos", desc: "De eventos corporativos a ativações de marca, planeamos e executamos projetos que criam impacto real.", icon: "📋" },
+    { title: "Marketing e Comunicação Digital", desc: "Campanhas, conteúdo e presença digital que aumentam o alcance e o envolvimento em todos os canais.", icon: "📈" }
   ]
 };
 
@@ -109,6 +113,10 @@ export const HERO_WORDS = {
 
 export const CLIENTS_INITIAL = ["Rio Branco Diamantes","Coroa Azul Piscinas","O Leme Educare","Fundação AHAVE"];
 export const CLIENTS_MORE = ["The Wine Court","FCKS","New Transitários","Luxury Pool","Malamu","Bico do Sapato","Diesel Barbershop","Angola Sessions","Café Baía","Ruben Produções","Wiza"];
+export const CLIENTS_ALL = [...CLIENTS_INITIAL, ...CLIENTS_MORE];
+
+// Literal in the source design — not translated between EN/PT.
+export const FOUNDER_NAME = "isabel kimora";
 
 export const FAQS = {
   en: [
@@ -130,7 +138,3 @@ export const FAQS = {
     { q: "A IdealIsa também pode gerir as nossas redes sociais e presença digital?", a: "Sim. Criamos e mantemos websites, landing pages e campanhas digitais, e podemos gerir a estratégia digital e o conteúdo dos vossos canais de forma contínua." }
   ]
 };
-
-// Standalone "Who We Are" / "What We Do" pages are English-only in the source design.
-export const SERVICES_STATIC = SERVICES.en;
-export const VALUES_STATIC = VALUES.en;
