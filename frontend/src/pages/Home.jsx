@@ -23,7 +23,7 @@ function chunk(arr, size) {
 const TRUST_GROUPS = chunk(CLIENTS_ALL, 3);
 
 export default function Home() {
-  const [lang, setLang] = useState('en');
+  const [lang, setLang] = useState('pt');
   const [wordIndex, setWordIndex] = useState(0);
   const [showAllClients, setShowAllClients] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
